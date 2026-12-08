@@ -8,6 +8,8 @@ VITE_OMDB_API_KEY=YOUR_OMDB_API_KEY
 ```
 3. `npm run dev`
 4. `npm run build`
+   ## LIVE URL
+   https://movie-review-website-omdb.netlify.app/
 
    ## Troubleshooting
 
